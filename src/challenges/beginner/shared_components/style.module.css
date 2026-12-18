@@ -1,0 +1,33 @@
+.preview {
+  border: 1px solid #000;
+  padding: 1rem;
+  text-align: center;
+}
+
+.field {
+  margin-block-start: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.field input {
+  inline-size: 3rem;
+  block-size: 44px;
+  border: 1px solid #000;
+  background: #fff;
+  cursor: pointer;
+}
+
+.field input:focus-visible {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+
+.contrastRatio {
+  display: block;
+  font-weight: 600;
+  font-size: 1.25rem;
+  margin-block: 0.75rem 1rem;
+}

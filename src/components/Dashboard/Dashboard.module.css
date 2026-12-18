@@ -1,0 +1,26 @@
+.trackers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr));
+  gap: 1rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tracker {
+  border: 1px solid currentColor;
+  padding: 1rem;
+}
+
+.tracker h3 {
+  margin: 0 0 0.75rem;
+}
+
+.tracker progress {
+  display: block;
+  inline-size: 100%;
+}
+
+.tracker p {
+  margin: 0.5rem 0 0;
+}

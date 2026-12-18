@@ -1,0 +1,42 @@
+import type { ChallengeItem } from "../types/challenge";
+import ColourContrast451Challenge from "./beginner/001-colour-contrast";
+import ColourContrast31Challenge from "./beginner/002-colour-contrast";
+import ReturnFocusChallenge from "./intermediate/001-return-focus";
+
+const beginnerChallenges = [
+  {
+    id: "b-001-colour-contrast",
+    path: "/challenges/beginner/001-colour-contrast",
+    title: "Colour Contrast (4.5:1)",
+    shortLabel: "B-001",
+    component: ColourContrast451Challenge,
+    level: "beginner",
+    category: "design",
+  },
+  {
+    id: "b-002-colour-contrast",
+    path: "/challenges/beginner/002-colour-contrast",
+    title: "Colour Contrast (3:1)",
+    shortLabel: "B-002",
+    component: ColourContrast31Challenge,
+    level: "beginner",
+    category: "design",
+  },
+] satisfies ChallengeItem[];
+
+const intermediateChallenges = [
+  {
+    id: "i-001-return-focus",
+    path: "/challenges/intermediate/001-return-focus",
+    title: "Return Focus",
+    shortLabel: "I-001",
+    component: ReturnFocusChallenge,
+    level: "intermediate",
+    category: "development",
+  },
+] satisfies ChallengeItem[];
+
+export const CHALLENGES: ChallengeItem[] = [
+  ...beginnerChallenges,
+  ...intermediateChallenges,
+];

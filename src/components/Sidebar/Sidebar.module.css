@@ -1,0 +1,157 @@
+.sidebar {
+  background-color: #ffffff;
+  border-right: 1px solid #000000;
+  transition:
+    width 0.2s ease,
+    transform 0.2s ease;
+  flex-shrink: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+.expanded {
+  width: 280px;
+}
+
+.collapsed {
+  width: 120px;
+}
+
+.details {
+  margin: 0;
+  padding: 0;
+}
+
+.summary {
+  cursor: pointer;
+  padding: 0.85rem 1rem;
+  background-color: #f0f0f0;
+  border-bottom: 1px solid #000000;
+  font-weight: 600;
+}
+
+.navList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+}
+
+.labelWrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  justify-content: space-between;
+  flex-direction: row;
+  width: 100%;
+}
+
+.navLink {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  width: 100%;
+  padding: 0.85rem 1rem;
+  background-color: #ffffff;
+  color: #000000;
+  text-decoration: none;
+  border-bottom: 1px solid #000000;
+  font-size: 0.95rem;
+  white-space: nowrap;
+}
+
+.navLink:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+.active {
+  background-color: #000000;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.shortLabel {
+  display: inline-block;
+  text-align: center;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.fullLabel {
+  flex: 1;
+}
+
+.backdrop {
+  display: none;
+}
+
+.challengeState {
+  border: 2px solid #000;
+  padding: 0.2rem;
+  border-radius: 16px;
+  font-size: 0.85rem;
+  text-align: center;
+  min-width: 28px;
+  min-height: 28px;
+}
+
+.passed {
+  border-color: #008f5e;
+}
+
+.active .passed {
+  border-color: #008f5e;
+}
+
+.failed {
+  border-color: #990202;
+}
+
+.active .failed {
+  border-color: #f00;
+}
+
+.unknown {
+  border-color: #ddd;
+}
+
+.active .unknown {
+  border-color: #eee;
+}
+
+@media (max-width: 767px) {
+  .sidebar {
+    position: fixed;
+    top: 56px;
+    bottom: 0;
+    left: 0;
+    width: 280px;
+    z-index: 25;
+    transform: translateX(-100%);
+  }
+
+  .mobileOpen {
+    transform: translateX(0);
+  }
+
+  .collapsed .fullLabel {
+    display: inline;
+  }
+
+  .backdrop {
+    display: block;
+    position: fixed;
+    inset: 56px 0 0 0;
+    background-color: #000000;
+    opacity: 0.5;
+    z-index: 20;
+  }
+}

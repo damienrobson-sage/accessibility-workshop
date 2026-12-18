@@ -1,0 +1,30 @@
+.results {
+  margin-block-start: 1rem;
+  padding-block-start: 1rem;
+  border-block-start: 1px solid #000;
+}
+
+.results p {
+  line-height: 1.5;
+  margin: 0.5rem 0 0;
+}
+
+.passPill,
+.failPill {
+  display: inline-block;
+  border: 1px solid currentColor;
+  padding: 0.25rem 0.5rem;
+  font-weight: 600;
+}
+
+.passPill {
+  color: #006847;
+}
+
+.failPill {
+  color: #990202;
+}
+
+.feedback:has(span:not(:empty)) {
+  margin-block-start: 0.75rem;
+}
