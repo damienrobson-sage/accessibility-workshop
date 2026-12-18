@@ -2,6 +2,7 @@ import type { ChallengeItem } from "../types/challenge";
 import ColourContrast451Challenge from "./beginner/001-colour-contrast";
 import ColourContrast31Challenge from "./beginner/002-colour-contrast";
 import AltTextChallenge from "./beginner/003-alt-text";
+import AsyncFormChallenge from "./advanced/001-async-form";
 import ReturnFocusChallenge from "./intermediate/001-return-focus";
 
 const beginnerChallenges = [
@@ -46,7 +47,20 @@ const intermediateChallenges = [
   },
 ] satisfies ChallengeItem[];
 
+const advancedChallenges = [
+  {
+    id: "a-001-async-form",
+    path: "/challenges/advanced/001-async-form",
+    title: "Make an Async Form Accessible",
+    shortLabel: "A-001",
+    component: AsyncFormChallenge,
+    level: "advanced",
+    category: "development",
+  },
+] satisfies ChallengeItem[];
+
 export const CHALLENGES: ChallengeItem[] = [
   ...beginnerChallenges,
   ...intermediateChallenges,
+  ...advancedChallenges,
 ];
