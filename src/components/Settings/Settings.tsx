@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useChallengeStates } from "../../hooks/useChallengeStates";
 import { useDocumentTitle } from "../../hooks/useDocumentTitle";
+import style from "./Settings.module.css";
 
 export default function Settings() {
   useDocumentTitle("Settings: Accessibility Workshop");
@@ -28,7 +29,7 @@ export default function Settings() {
       <section aria-labelledby="progress-settings">
         <h2 id="progress-settings">Challenge progress</h2>
         <p>Reset all saved pass and fail results in this browser.</p>
-        <button type="button" onClick={resetProgress}>
+        <button type="button" onClick={resetProgress} className={style.button}>
           Reset all progress
         </button>
         <p role="status">{resetMessage}</p>

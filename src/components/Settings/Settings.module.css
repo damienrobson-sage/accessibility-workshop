@@ -1,0 +1,31 @@
+.button {
+  border: 1px solid #000;
+  background: #fff;
+  color: #000;
+  font: inherit;
+  font-weight: 600;
+  min-block-size: 44px;
+  padding: 0.5rem 1rem;
+  inline-size: 100%;
+  cursor: pointer;
+}
+
+.button:disabled {
+  background: #f0f0f0;
+  color: #595959;
+  cursor: default;
+}
+
+.button:enabled:hover {
+  background: #000;
+  color: #fff;
+}
+
+.button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.button:hover:focus-visible {
+  outline-color: #000;
+}
