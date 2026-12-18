@@ -30,3 +30,28 @@
   font-weight: 600;
   margin: 0;
 }
+
+.mobileNavigation {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  .mobileNavigation {
+    display: block;
+    margin-inline-start: auto;
+  }
+
+  .toggleButton {
+    min-block-size: 44px;
+  }
+
+  .mobilePanel {
+    position: absolute;
+    inset-block-start: 100%;
+    inset-inline: 0;
+    max-block-size: calc(100dvh - 56px);
+    overflow: auto;
+    background: #fff;
+    border-block-end: 1px solid #000;
+  }
+}

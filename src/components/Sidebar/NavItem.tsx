@@ -6,11 +6,11 @@ import styles from "./Sidebar.module.css";
 export default function NavItem({
   item,
   completion,
-  onCloseMobile,
+  onNavigate,
 }: {
   item: ChallengeItem;
   completion: ChallengeCompletion;
-  onCloseMobile: () => void;
+  onNavigate?: () => void;
 }) {
   const visualState =
     completion === true ? "passed" : completion === false ? "failed" : "unknown";
@@ -23,7 +23,7 @@ export default function NavItem({
     <li>
       <NavLink
         to={item.path}
-        onClick={onCloseMobile}
+        onClick={onNavigate}
         title={item.title}
         end
         className={({ isActive }) =>

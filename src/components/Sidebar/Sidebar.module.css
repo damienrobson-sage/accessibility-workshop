@@ -1,20 +1,10 @@
 .sidebar {
   background-color: #ffffff;
   border-right: 1px solid #000000;
-  transition:
-    width 0.2s ease,
-    transform 0.2s ease;
+  width: 280px;
   flex-shrink: 0;
   overflow-x: hidden;
   overflow-y: auto;
-}
-
-.expanded {
-  width: 280px;
-}
-
-.collapsed {
-  width: 120px;
 }
 
 .details {
@@ -89,10 +79,6 @@
   flex: 1;
 }
 
-.backdrop {
-  display: none;
-}
-
 .challengeState {
   border: 2px solid #000;
   padding: 0.2rem;
@@ -129,29 +115,6 @@
 
 @media (max-width: 767px) {
   .sidebar {
-    position: fixed;
-    top: 56px;
-    bottom: 0;
-    left: 0;
-    width: 280px;
-    z-index: 25;
-    transform: translateX(-100%);
-  }
-
-  .mobileOpen {
-    transform: translateX(0);
-  }
-
-  .collapsed .fullLabel {
-    display: inline;
-  }
-
-  .backdrop {
-    display: block;
-    position: fixed;
-    inset: 56px 0 0 0;
-    background-color: #000000;
-    opacity: 0.5;
-    z-index: 20;
+    display: none;
   }
 }

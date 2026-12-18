@@ -1,4 +1,3 @@
-import { useState, useSyncExternalStore } from "react";
 import {
   BrowserRouter,
   matchPath,
@@ -18,25 +17,8 @@ import { useDocumentTitle } from "./hooks/useDocumentTitle";
 import Dashboard from "./components/Dashboard/Dashboard";
 import Settings from "./components/Settings/Settings";
 
-const mobileQuery = "(max-width: 767px)";
-
-function subscribeToMobileLayout(onChange: () => void) {
-  const media = window.matchMedia(mobileQuery);
-  media.addEventListener("change", onChange);
-  return () => media.removeEventListener("change", onChange);
-}
-
-function isMobileLayout() {
-  return window.matchMedia(mobileQuery).matches;
-}
-
 function AppShell() {
-  const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const { pathname } = useLocation();
-  const isMobile = useSyncExternalStore(
-    subscribeToMobileLayout,
-    isMobileLayout,
-  );
   useDocumentTitle("Accessibility Workshop");
 
   const activeChallenge = CHALLENGES.find((item) =>
@@ -51,16 +33,10 @@ function AppShell() {
 
   return (
     <div className={styles.appShell}>
-      <Header title={"Accessibility Workshop"} />
+      <Header title="Accessibility Workshop" navigationItems={CHALLENGES} />
 
       <div className={styles.bodyWrapper}>
-        <Sidebar
-          items={CHALLENGES}
-          isOpen
-          isMobileOpen={isMobile && isMobileMenuOpen}
-          isInert={isMobile && !isMobileMenuOpen}
-          onCloseMobile={() => setIsMobileMenuOpen(false)}
-        />
+        <Sidebar items={CHALLENGES} />
 
         <Routes>
           <Route
