@@ -1,6 +1,7 @@
 import type { ChallengeItem } from "../types/challenge";
 import ColourContrast451Challenge from "./beginner/001-colour-contrast";
 import ColourContrast31Challenge from "./beginner/002-colour-contrast";
+import AltTextChallenge from "./beginner/003-alt-text";
 import ReturnFocusChallenge from "./intermediate/001-return-focus";
 
 const beginnerChallenges = [
@@ -21,6 +22,15 @@ const beginnerChallenges = [
     component: ColourContrast31Challenge,
     level: "beginner",
     category: "design",
+  },
+  {
+    id: "b-003-alt-text",
+    path: "/challenges/beginner/003-alt-text",
+    title: "Alt Text in Context",
+    shortLabel: "B-003",
+    component: AltTextChallenge,
+    level: "beginner",
+    category: "general",
   },
 ] satisfies ChallengeItem[];
 
